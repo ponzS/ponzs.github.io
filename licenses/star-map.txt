@@ -1,0 +1,9 @@
+Deep Star Maps 2020
+NASA's Scientific Visualization Studio, Ernie Wright (USRA)
+https://science.nasa.gov/svs/deep-star-maps-2020/
+
+Stellar catalogs include Hipparcos, Tycho-2, UCAC3 (USNO) and Gaia DR2 (Gaia team/ESA).
+Source texture
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004851/starmap_2020_8k_gal.exr
+
+The central 180° by 90° field was cropped, color graded, and converted to JPEG at two resolutions. The scene adds a separate layer of foreground stars and animated reflections. The static previews use the same scene.
